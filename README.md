@@ -4,7 +4,7 @@ Build a modern, responsive FAQ Accordion Widget using **HTML, CSS & JavaScript**
 
 This repository contains a simple yet professional FAQ section where users can click questions to reveal answers with smooth animation.
 
-> 🚀 A *live demo page* will be available soon!
+> 🚀 A *live demo page* https://the-debugger2.github.io/Syntecxhub_FAQ-Accordion-Widget/
 
 ---
 
@@ -37,7 +37,7 @@ It’s lightweight, responsive, and perfect for portfolios, documentation sites,
 ## 🌐 Live Demo
 
 A hosted demo of this widget will be added soon.  
-Stay tuned for the link! 📍
+https://the-debugger2.github.io/Syntecxhub_FAQ-Accordion-Widget/ 📍
 
 ---
 
